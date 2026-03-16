@@ -1,0 +1,180 @@
+Here is a **clean, professional README.md** you can directly paste — short, structured, and perfect for GitHub + placements.
+
+---
+
+## ✅ Replace your `README.md` with this
+
+```md
+# 🧩 Task Manager — Full Stack Web Application
+
+A full-stack Task Management web application built using **React**, **ASP.NET Core Web API**, and **SQL Server**.  
+The application allows users to register, log in securely, and manage personal tasks through a modern dashboard.
+
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- React.js (Vite)
+- JavaScript (ES6)
+- HTML5 & CSS3
+- React Router
+
+### Backend
+- ASP.NET Core Web API
+- C#
+- JWT Authentication
+
+### Database
+- Microsoft SQL Server (SSMS)
+
+---
+
+## ✨ Features
+
+- ✅ User Registration & Login
+- ✅ JWT-based Authentication
+- ✅ Protected Routes
+- ✅ Dashboard after login
+- ✅ Add Tasks
+- ✅ Edit Tasks
+- ✅ Soft Delete Tasks
+- ✅ User-specific task management
+
+---
+
+## 🏗️ Architecture
+
+```
+
+React Frontend
+↓ API Calls
+ASP.NET Core Web API
+↓
+SQL Server Database
+
+```
+
+---
+
+## 📁 Project Structure
+
+```
+
+TaskManager/
+│
+├── task-manager-ui/     # React Frontend
+└── TaskManagerApi/      # ASP.NET Core Backend
+
+````
+
+---
+
+## 🔐 Authentication Flow
+
+1. User registers an account
+2. User logs in
+3. Backend generates JWT Token
+4. Token stored in browser (localStorage)
+5. Protected APIs accessed using Bearer Token
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/Bdr448/Task-Manager-Full-Stack-Web-Application-React-ASP.NET-Core-SQL-Server-.git
+````
+
+---
+
+### 2️⃣ Backend Setup (.NET API)
+
+```bash
+cd TaskManagerApi
+dotnet restore
+dotnet run
+```
+
+API runs on:
+
+```
+http://localhost:5022
+```
+
+---
+
+### 3️⃣ Frontend Setup (React)
+
+```bash
+cd task-manager-ui
+npm install
+npm run dev
+```
+
+Frontend runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🗄️ Database
+
+* SQL Server database used
+* Tables:
+
+  * `AppUsers`
+  * `BT_Tasks`
+* Tasks linked to users using Foreign Key (`UserId`)
+
+---
+
+## 🎯 Project Purpose
+
+This project demonstrates:
+
+* Full-stack development
+* REST API design
+* JWT Authentication
+* React dashboard UI
+* Database relationships
+* Secure user-based data access
+
+---
+
+## 👨‍💻 Author
+
+**Bhavya Raval**
+
+---
+
+⭐ If you like this project, feel free to star the repository!
+
+````
+
+---
+
+## ✅ After pasting README
+
+Run:
+
+```powershell
+git add README.md
+git commit -m "Added professional README"
+git push
+````
+
+---
+
+If you want next, I can help you make a **🔥 recruiter-level README** with:
+
+✅ Screenshots section
+✅ Live architecture diagram
+✅ API endpoints table
+✅ Resume-ready GitHub styling
+
+(That’s what makes projects look *industry-level*, not student-level.)
